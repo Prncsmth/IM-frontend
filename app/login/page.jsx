@@ -29,11 +29,10 @@ export default function LoginPage() {
         },
         withCredentials: true
       }).then((res) => {
-        if(res.data.status){
+        if(res.data.status && res.data.isOnboarded){
           router.push("/home");
         } else {
-          let message = res.data.message;
-          alert(message);
+          router.push("/user-onboarding");
         }
       })
     } catch (error) {

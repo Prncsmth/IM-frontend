@@ -19,5 +19,5 @@ export function middleware(request){
 }
 
 export const config = {
-  matcher: [ "/home", "/login" ]
+  matcher: [ "/home", "/login", "/profile", "/change-password", "/forgot-password" ]
 }
